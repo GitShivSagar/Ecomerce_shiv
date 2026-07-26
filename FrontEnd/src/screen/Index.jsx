@@ -22,10 +22,11 @@ const Index = () => {
         axios.get(PRODUCTS)// we can use manually url or api here also but for clean code we store in a varaiable and use it instead of api or url.
             .then((response) => {
                 console.log(response.data)
-                setproductlist(response.data.products)//here products is coming from indexController static varaible 
-                setcategorylist(response.data.products)//here products is coming from indexController static varaible 
+                const products = response.data.products || []
+                setproductlist(products)
+                setcategorylist(products)
                 let setdata=new Set()
-                response.data.products.map(d=>setdata.add(d.product_category))
+                products.map(d=>setdata.add(d.product_category))
             console.log(setdata)
             setpVariant([...setdata])
             })

@@ -1,5 +1,5 @@
 
-const BASE_URL=process.env.REACT_APP_API_URL
+const BASE_URL=import.meta.env.VITE_API_URL
 
 export const PRODUCTS=BASE_URL+'products'
 export const PRODUCT_DETAILS=BASE_URL+'productdetails?pid='

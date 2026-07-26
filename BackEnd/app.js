@@ -1,3 +1,4 @@
+import 'dotenv/config'
 import express from 'express'
 import indexRoute from './Routes/indexRoute.js'
 import adminRoute from './Routes/adminRoute.js'
@@ -5,9 +6,6 @@ import customerRoute from './Routes/customerRoute.js'
 import dbConnect from './dbConnect/dbConnect.js'
 import cors from 'cors'
 // import bcrypt from 'bcrypt'
-import dotenv from 'dotenv'
-dotenv.config({path:"./.env"})
-
 
 const server=express()
 const PORTNO=process.env.PORT || process.env.PORT_NO || 4000

@@ -1,6 +1,5 @@
+import 'dotenv/config'
 import Razorpay from 'razorpay'
-import dotenv from 'dotenv'
-dotenv.config({path:"./.env"})
 
 
 var  instance=new Razorpay({
